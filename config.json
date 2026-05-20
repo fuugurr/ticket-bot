@@ -1,0 +1,23 @@
+{
+  "TOKEN": "",
+  "guildID": "1504529856157712505",
+  "dashboard": {
+    "username": "wick",
+    "password": "wick123",
+    "port": "3000"
+  },
+  "BACKGROUND": "https://cdn.discordapp.com/attachments/1504780307180683336/1505133032888205372/background.png?ex=6a0d785f&is=6a0c26df&hm=8e2281acbd92914de3cf00512ebac562d3d47e22426b6ebf8b77f0be2f1993a4&",
+  "LINE": "https://cdn.discordapp.com/attachments/1504780307180683336/1506367702367993957/2.jpeg?ex=6a0e01bf&is=6a0cb03f&hm=fd930201e1a10d077edfe9fc252c1bbc2583b1df680c1b4a253eb24013cf2151&",
+  "categoryID": "1504780164003795005",
+  "logChannel": "1504780366127431771",
+  "feedbackLogChannel": "1504780366127431771",
+  "language": "ar",
+  "sectionType": "list",
+  "optionConfig": {},
+  "ticketOptions": [],
+  "colors": {
+    "Support": "Primary",
+    "Report": "Primary",
+    "Apply Staff": "Primary"
+  }
+}
